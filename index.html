@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PlayZone | Sports Facility Booking</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#home">⚽ PlayZone</a>
+  <nav><a href="#home">Home</a><a href="#facilities">Facilities</a><a href="#booking">Book</a><a href="#mybookings">My Bookings</a><a class="nav-cta" href="#booking">Book Now</a></nav>
+</header>
+<section class="hero" id="home">
+  <div class="hero-copy"><p class="eyebrow">YOUR GAME. YOUR TIME.</p><h1>Book a court.<br><span>Play your best.</span></h1>
+  <p>Choose your favourite sport, find a time that works and get ready to play.</p><a class="btn" href="#facilities">Explore Facilities</a></div>
+  <div class="hero-visual">🏸<span class="ball">🏀</span><b class="small">⚽</b></div>
+</section>
+<main class="wrap" id="facilities">
+  <div class="section-title"><div><p class="eyebrow">CHOOSE YOUR GAME</p><h2>Our Facilities</h2></div><p>Five sports. One place to play.</p></div>
+  <div class="cards">
+    <article class="card"><div class="sport-photo photo-football"><span>⚽</span></div><div class="card-body"><span class="type">OUTDOOR</span><h3>Football Ground</h3><p>Gather your team for a friendly match.</p><div class="card-foot"><div class="price">₹800 <small>/ hour</small></div><div class="rating">★ 4.8</div></div></div></article>
+    <article class="card"><div class="sport-photo photo-badminton"><span>🏸</span></div><div class="card-body"><span class="type">INDOOR</span><h3>Badminton Court</h3><p>Singles or doubles, your choice.</p><div class="card-foot"><div class="price">₹300 <small>/ hour</small></div><div class="rating">★ 4.7</div></div></div></article>
+    <article class="card"><div class="sport-photo photo-cricket"><span>🏏</span></div><div class="card-body"><span class="type">OUTDOOR</span><h3>Cricket Nets</h3><p>Sharpen your batting and bowling.</p><div class="card-foot"><div class="price">₹500 <small>/ hour</small></div><div class="rating">★ 4.9</div></div></div></article>
+    <article class="card"><div class="sport-photo photo-basketball"><span>🏀</span></div><div class="card-body"><span class="type">OUTDOOR</span><h3>Basketball Court</h3><p>Practice shots or play a full game.</p><div class="card-foot"><div class="price">₹600 <small>/ hour</small></div><div class="rating">★ 4.6</div></div></div></article>
+    <article class="card"><div class="sport-photo photo-tennis"><span>🎾</span></div><div class="card-body"><span class="type">OUTDOOR</span><h3>Tennis Court</h3><p>Play a match or practise your serve.</p><div class="card-foot"><div class="price">₹450 <small>/ hour</small></div><div class="rating">★ 4.7</div></div></div></article>
+  </div>
+</main>
+<section class="wrap" id="booking">
+  <div class="section-title"><div><p class="eyebrow">RESERVE YOUR SLOT</p><h2>Booking Form</h2></div><p>Choose date, facility and time</p></div>
+  <div class="booking-panel">
+    <form action="#booking-demo-confirmed">
+      <label for="sport">Sport / Facility</label>
+      <select id="sport" name="sport" required><option value="">Choose a facility</option><option>Football Ground — ₹800/hour</option><option>Badminton Court — ₹300/hour</option><option>Cricket Nets — ₹500/hour</option><option>Basketball Court — ₹600/hour</option><option>Tennis Court — ₹450/hour</option></select>
+      <label for="date">Booking Date</label><input type="date" id="date" name="date" min="2026-11-30" required>
+      <label>Available Time Slots (sample availability)</label>
+      <div class="slots">
+        <label class="slot"><input type="radio" name="time" required value="6 AM"><span>6–7 AM</span></label>
+        <label class="slot"><input type="radio" name="time" value="7 AM"><span>7–8 AM</span></label>
+        <label class="slot booked"><input type="radio" disabled><span>8–9 AM</span></label>
+        <label class="slot"><input type="radio" name="time" value="9 AM"><span>9–10 AM</span></label>
+        <label class="slot"><input type="radio" name="time" value="10 AM"><span>10–11 AM</span></label>
+        <label class="slot booked"><input type="radio" disabled><span>11 AM–12 PM</span></label>
+        <label class="slot"><input type="radio" name="time" value="12 PM"><span>12–1 PM</span></label>
+        <label class="slot"><input type="radio" name="time" value="1 PM"><span>1–2 PM</span></label>
+        <label class="slot"><input type="radio" name="time" value="2 PM"><span>2–3 PM</span></label>
+        <label class="slot"><input type="radio" name="time" value="3 PM"><span>3–4 PM</span></label>
+        <label class="slot booked"><input type="radio" disabled><span>4–5 PM</span></label>
+        <label class="slot"><input type="radio" name="time" value="5 PM"><span>5–6 PM</span></label>
+        <label class="slot"><input type="radio" name="time" value="6 PM"><span>6–7 PM</span></label>
+        <label class="slot"><input type="radio" name="time" value="7 PM"><span>7–8 PM</span></label>
+        <label class="slot"><input type="radio" name="time" value="8 PM"><span>8–9 PM</span></label>
+        <label class="slot"><input type="radio" name="time" value="9 PM"><span>9–10 PM</span></label>
+      </div>
+      <div class="legend"><span><i class="available"></i>Available (demo)</span><span><i class="chosen"></i>Selected</span><span><i class="unavailable"></i>Unavailable (demo)</span></div>
+      <label for="name">Full Name</label><input type="text" id="name" placeholder="Enter your name" required>
+      <label for="email">Email (optional)</label><input type="email" id="email" placeholder="you@example.com">
+      <p class="note">This is a frontend-only demonstration. The form checks required fields, but it does not store bookings or check real-time availability.</p>
+      <button class="btn" type="submit">Submit Booking Request</button>
+    </form>
+    <aside class="summary">
+      <h3>Booking Summary</h3>
+      <div class="summary-row"><span>Facility</span><strong>Example: Badminton</strong></div>
+      <div class="summary-row"><span>Date</span><strong>Selected date (demo)</strong></div>
+      <div class="summary-row"><span>Time</span><strong>Selected slot (demo)</strong></div>
+      <div class="summary-row"><span>Duration</span><strong>1 hour</strong></div>
+      <div class="summary-row"><span>Facility fee</span><strong>₹300</strong></div>
+      <div class="summary-row"><span>Total</span><strong class="total">₹300</strong></div>
+      <p class="note">Example summary only. Without JavaScript, this panel cannot update based on your selections.</p>
+    </aside>
+  </div>
+</section>
+<section class="wrap" id="mybookings">
+  <div class="section-title"><div><p class="eyebrow">YOUR RESERVATIONS</p><h2>My Bookings</h2></div><p>Example booking card</p></div>
+  <div class="my-booking">
+    <div><span class="status">DEMO · REQUESTED</span><h3>Badminton Court</h3><div class="booking-id">Booking ID: PZ-DEMO-2026-001</div>
+      <div class="booking-detail"><div>Date<strong>30 Nov 2026</strong></div><div>Time<strong>6:00 PM – 7:00 PM</strong></div><div>Duration<strong>1 hour</strong></div><div>Amount<strong>₹300</strong></div></div>
+    </div>
+    <a class="btn secondary" href="#receipt">View Receipt</a>
+  </div>
+  <p class="note">Sample booking only. Saving, listing, and cancelling actual user bookings require JavaScript or a backend.</p>
+</section>
+<section class="wrap" id="receipt">
+  <div class="section-title"><div><p class="eyebrow">BOOKING DOCUMENT</p><h2>Receipt Preview</h2></div></div>
+  <div class="receipt">
+    <div class="receipt-head"><div><h3>⚽ PlayZone</h3><p>Sports Facility Booking</p></div><div><strong>RECEIPT · DEMO</strong><p>Booking ID: PZ-DEMO-2026-001</p></div></div>
+    <div class="summary-row"><span>Customer</span><strong>Demo Customer</strong></div>
+    <div class="summary-row"><span>Facility</span><strong>Badminton Court</strong></div>
+    <div class="summary-row"><span>Date</span><strong>30 Nov 2026</strong></div>
+    <div class="summary-row"><span>Time</span><strong>6:00 PM – 7:00 PM</strong></div>
+    <div class="summary-row"><span>Duration</span><strong>1 hour</strong></div>
+    <div class="summary-row"><span>Amount</span><strong class="total">₹300</strong></div>
+    <p style="margin-top:18px">This is a sample receipt for demonstration purposes, not proof of a real booking.</p>
+  </div>
+  <p style="text-align:center"><a class="print-link" href="#receipt">Receipt preview — use browser Print</a></p>
+</section>
+<section class="wrap about"><h2>Ready, set, play!</h2><p>Choose your sport, reserve your time and enjoy the game.</p></section>
+<footer>© 2026 PlayZone Sports Booking · HTML & CSS Student Project</footer>
+<div class="modal" id="booking-demo-confirmed"><div class="modal-box"><div class="tick">🎉</div><h2>Request Submitted (Demo)</h2><p>Your form reached this demonstration confirmation screen. No booking has been saved or confirmed.</p><a class="btn" href="#facilities">Back to Facilities</a></div></div>
+</body>
+</html>
